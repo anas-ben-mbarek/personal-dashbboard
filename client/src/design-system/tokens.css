@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap');
+
+:root {
+  --bg-base:        #091124;
+  --bg-surface:     #111a35;
+  --bg-elevated:    #172241;
+  --bg-hover:       #20305b;
+  --bg-sidebar:     rgba(12, 20, 43, 0.94);
+  --bg-content:     rgba(24, 36, 72, 0.88);
+  --bg-frame:       rgba(20, 31, 65, 0.94);
+  --bg-panel:       rgba(17, 26, 54, 0.76);
+  --bg-panel-solid: #111b38;
+  --bg-input:       rgba(8, 12, 28, 0.70);
+  --bg-veil:        rgba(255, 255, 255, 0.035);
+  --bg-veil-strong: rgba(255, 255, 255, 0.065);
+  --bg-blackout:    rgba(2, 5, 14, 0.72);
+
+  --accent:         #3467ff;
+  --accent-hover:   #2351df;
+  --accent-soft:    #8fb5ff;
+  --accent-wash:    rgba(52, 103, 255, 0.12);
+  --accent-muted:   rgba(52, 103, 255, 0.18);
+  --accent-border:  rgba(119, 158, 255, 0.38);
+  --accent-glow:    rgba(52, 103, 255, 0.44);
+  --chart-grid:     rgba(143, 181, 255, 0.12);
+  --chart-cursor:   rgba(143, 181, 255, 0.07);
+  --chart-sheen:    rgba(143, 181, 255, 0.18);
+
+  --lux:            #f4c95d;
+  --lux-muted:      rgba(244, 201, 93, 0.12);
+  --lux-border:     rgba(244, 201, 93, 0.28);
+  --teal:           #2dd4bf;
+  --teal-muted:     rgba(45, 212, 191, 0.12);
+  --teal-border:    rgba(45, 212, 191, 0.28);
+
+  --positive:       #22c55e;
+  --positive-muted: rgba(34, 197, 94, 0.12);
+  --positive-border:rgba(34, 197, 94, 0.35);
+  --negative:       #ef4444;
+  --negative-muted: rgba(239, 68, 68, 0.12);
+  --negative-border:rgba(239, 68, 68, 0.35);
+  --warning:        #f59e0b;
+  --warning-muted:  rgba(245, 158, 11, 0.12);
+  --warning-border: rgba(245, 158, 11, 0.35);
+
+  --text-primary:   #f7f8fb;
+  --text-secondary: #a7b0c0;
+  --text-muted:     #687386;
+  --text-disabled:  #3c4656;
+
+  --border:         rgba(255, 255, 255, 0.075);
+  --border-strong:  rgba(255, 255, 255, 0.14);
+  --border-glow:    rgba(255, 255, 255, 0.20);
+  --grid-line:      rgba(255, 255, 255, 0.045);
+  --focus-ring:     rgba(59, 130, 246, 0.30);
+  --star-soft:      rgba(255, 255, 255, 0.32);
+  --star-bright:    rgba(255, 255, 255, 0.64);
+  --horizon-glow:   rgba(245, 190, 105, 0.24);
+  --mountain:       rgba(4, 7, 18, 0.74);
+
+  --shadow-card:    0 24px 70px rgba(0, 0, 0, 0.24), 0 0 0 1px var(--border);
+  --shadow-elevated:0 32px 110px rgba(0, 0, 0, 0.48);
+  --shadow-button:  0 16px 42px rgba(52, 103, 255, 0.38);
+  --shadow-soft:    0 18px 54px rgba(0, 0, 0, 0.30);
+
+  --radius-sm:  12px;
+  --radius-md:  18px;
+  --radius-lg:  26px;
+  --radius-xl:  38px;
+
+  --font-sans:  'Manrope', system-ui, sans-serif;
+  --font-display: 'Sora', var(--font-sans);
+  --font-mono:  'JetBrains Mono', monospace;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--bg-base); color: var(--text-primary); font-family: var(--font-sans); }
